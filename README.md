@@ -1,18 +1,28 @@
-# Hi there, I'm Aditya K👋
+# Hi there, I'm Aditya K 👋
 
 ## Tech I Use
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,tailwind,nodejs,fastapi,postgres,mongodb,docker&perline=12" alt="Python, Java, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Node.js, FastAPI, PostgreSQL, MongoDB, Docker" />
+  <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white" alt="Java" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" /></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js" /></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js" /></a>
+  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" /></a>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel" /></a>
 </p>
 
 ## Selected Projects
 
-* **[InterviewIQ](https://github.com/AdityaKrishnamurthy/InterviewIQ)** — Adaptive AI interview platform that cross-examines resume claims against a job description, with company personas and voice answers. *React, Node.js, MongoDB*
-* **[Multimodal Deepfake Detector](https://github.com/AdityaKrishnamurthy/Multimodal-deepfake-detector)** — Xception video branch and CNN audio branch fused with cross-modal attention; 94% accuracy on unseen identities. *Python, TensorFlow*
-* **[Real-Time Network Intrusion Detection](https://github.com/AdityaKrishnamurthy/DSA-MiniProject)** — Kafka streaming pipeline scoring network flows with an Isolation Forest and a live Streamlit dashboard. *Python, Kafka, scikit-learn*
-* **[Reach-Inbox](https://github.com/AdityaKrishnamurthy/Reach-Inbox)** — Email scheduler where every send is a BullMQ delayed job on Redis, with restart-safe scheduling, atomic per-sender rate limits and Google OAuth. *TypeScript, Express, PostgreSQL, Redis, Next.js*
-* **[Wayfarer](https://github.com/AdityaKrishnamurthy/Wayfarer)** — Multi-agent travel planner: parallel flight, hotel and activity agents, deterministic budgeting and source-tagged results, covered by 63 tests. *Python, FastAPI, React, TypeScript*
-* **[ClaimChain](https://github.com/AdityaKrishnamurthy/ClaimChain)** — Evidence-first claim checker: extracts checkable claims, searches live Wikipedia and labels each claim Supported, Disputed, Mixed or Unverified with verbatim excerpts. *Next.js, TypeScript, Groq*
-* **[Competitor-Autopsy](https://github.com/AdityaKrishnamurthy/Competitor-Autopsy)** — Cited competitor research engine that keeps only verbatim quotes from fetched pages, with an SSRF-safe fetcher and citation validation. *TypeScript, Express, React*
-* **[RecoverX](https://github.com/AdityaKrishnamurthy/RecoverX)** — Razorpay Buildathon 2026: autonomous payment-recovery agent with LLM diagnosis, bounded retry workflows and an audit trail. *Next.js, Prisma, Inngest*
+- **[Study-Assistant](https://github.com/AdityaKrishnamurthy/Study-Assistant)** — Next.js AI-powered study platform featuring 3D flashcards, self-retrieval quizzes, and multi-provider LLM failover.
+- **[Devnovate](https://github.com/AdityaKrishnamurthy/Devnovate)** — MERN stack blogging platform with real-time split-screen Markdown preview and local storage fallback.
+- **[Gestara-AI](https://github.com/AdityaKrishnamurthy/Gestara-AI)** — Real-time Indian Sign Language interpreter leveraging MediaPipe landmark tracking and WCAG accessibility.
+- **[Multimodal-Deepfake-Detector](https://github.com/AdityaKrishnamurthy/Multimodal-Deepfake-Detector)** — Dual-branch deep learning model detecting manipulated audio and video using cross-modal attention.
+- **[ZoneTimes](https://github.com/AdityaKrishnamurthy/ZoneTimes)** — Lightweight real-time world clock app synchronizing global time zones using native browser APIs.
