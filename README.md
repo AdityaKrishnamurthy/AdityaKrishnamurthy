@@ -1,4 +1,4 @@
-# Hi there, I'm Aditya K 👋
+# Hi there, I'm Aditya K👋
 
 ## Tech I Use
 
@@ -22,8 +22,9 @@
 
 ## Selected Projects
 
-- **[Study-Assistant](https://github.com/AdityaKrishnamurthy/Study-Assistant)** — Next.js AI-powered study platform featuring 3D flashcards, self-retrieval quizzes, and multi-provider LLM failover.
-- **[Devnovate](https://github.com/AdityaKrishnamurthy/Devnovate)** — MERN stack blogging platform with real-time split-screen Markdown preview and local storage fallback.
-- **[Gestara-AI](https://github.com/AdityaKrishnamurthy/Gestara-AI)** — Real-time Indian Sign Language interpreter leveraging MediaPipe landmark tracking and WCAG accessibility.
-- **[Multimodal-Deepfake-Detector](https://github.com/AdityaKrishnamurthy/Multimodal-Deepfake-Detector)** — Dual-branch deep learning model detecting manipulated audio and video using cross-modal attention.
-- **[ZoneTimes](https://github.com/AdityaKrishnamurthy/ZoneTimes)** — Lightweight real-time world clock app synchronizing global time zones using native browser APIs.
+* **[Multimodal-Deepfake-Detector](https://github.com/AdityaKrishnamurthy/Multimodal-Deepfake-Detector)** — Dual-branch deep learning model detecting manipulated audio and video using cross-modal attention.
+* **[Devnovate](https://github.com/AdityaKrishnamurthy/Devnovate)** — MERN stack blogging platform with real-time split-screen Markdown preview and local storage fallback.
+* **[Study-Assistant](https://github.com/AdityaKrishnamurthy/Study-Assistant)** — Next.js AI-powered study platform featuring 3D flashcards, self-retrieval quizzes, and multi-provider LLM failover.
+* **[InterviewIQ](https://github.com/AdityaKrishnamurthy/InterviewIQ)** — AI-powered interview preparation platform designed to simulate interviews, evaluate responses, and provide personalized feedback.
+* **[Gestara-AI](https://github.com/AdityaKrishnamurthy/Gestara-AI)** — Real-time Indian Sign Language interpreter leveraging MediaPipe landmark tracking and WCAG accessibility.
+* **[ZoneTimes](https://github.com/AdityaKrishnamurthy/ZoneTimes)** — Lightweight real-time world clock app synchronizing global time zones using native browser APIs.
