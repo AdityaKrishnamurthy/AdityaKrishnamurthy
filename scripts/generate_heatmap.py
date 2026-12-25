@@ -14,22 +14,22 @@ USERNAME = os.environ.get("GITHUB_USER", "AdityaKrishnamurthy")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_SVG = REPO_ROOT / "images" / "heatmap.svg"
 
-# Deep Obsidian + Ocean Teal Palette (deep sea -> vibrant teal -> luminous seafoam)
+# Deep Obsidian + Electric Emerald Palette (deep forest -> vibrant emerald -> bright mint)
 BG = "#08090d"
 DOT = "#161720"
 BORDER = "#222430"
 TEXT = "#f8fafc"
 TEXT_SEC = "#a5adc0"
 TEXT_MUTED = "#6d7489"
-ACCENT = "#2dd4bf"
+ACCENT = "#34d399"
 
-# 5-step high-contrast Ocean Teal palette: (fill, text_color, border_stroke)
+# 5-step high-contrast Electric Emerald palette: (fill, text_color, border_stroke)
 SCALE = [
-    ("#101516", "#2f4042", "#1b2526"),  # 0 contributions
-    ("#0e3a38", "#ccfbf1", "#134e4a"),  # level 1: deep sea + pale seafoam text
-    ("#0f766e", "#f0fdfa", "#14b8a6"),  # level 2: rich teal + near-white text
-    ("#14b8a6", "#061110", "#2dd4bf"),  # level 3: vibrant teal + obsidian text
-    ("#5eead4", "#061110", "#99f6e4"),  # level 4: luminous seafoam + obsidian text
+    ("#111514", "#33423c", "#1d2623"),  # 0 contributions
+    ("#0d3b2b", "#a7f3d0", "#14533d"),  # level 1: deep forest + pale mint text
+    ("#057a55", "#ecfdf5", "#0e9f6e"),  # level 2: rich emerald + near-white text
+    ("#10b981", "#07110d", "#34d399"),  # level 3: vibrant emerald + obsidian text
+    ("#6ee7b7", "#07110d", "#a7f3d0"),  # level 4: bright mint + obsidian text
 ]
 
 
@@ -141,15 +141,15 @@ def main():
   <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
     <circle cx="2" cy="2" r="1.1" fill="{DOT}"/>
   </pattern>
-  <linearGradient id="teal-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#0d9488"/>
-    <stop offset="100%" stop-color="#5eead4"/>
+  <linearGradient id="emerald-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#059669"/>
+    <stop offset="100%" stop-color="#6ee7b7"/>
   </linearGradient>
 </defs>
 <rect width="{W}" height="{H}" rx="20" fill="{BG}"/>
 <rect width="{W}" height="{H}" rx="20" fill="url(#dotgrid)"/>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="19.5" fill="none" stroke="{BORDER}"/>
-<rect x="48" y="34" width="52" height="3.5" rx="1.75" fill="url(#teal-grad)"/>
+<rect x="48" y="34" width="52" height="3.5" rx="1.75" fill="url(#emerald-grad)"/>
 <text x="48" y="72" class="s" font-size="32" font-weight="800" letter-spacing="-0.6" fill="{ACCENT}">{total_6m:,}<tspan fill="{TEXT}" font-size="20" font-weight="600" letter-spacing="0" dx="10">contributions in the last 6 months</tspan></text>
 <text x="{W - 48}" y="68" class="m" font-size="13.5" fill="{TEXT_MUTED}" text-anchor="end">{active_6m} active days · best streak {best_streak}d</text>
 {''.join(month_labels)}
