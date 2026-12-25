@@ -1,18 +1,46 @@
-# Hi there, I'm Aditya K👋
+<div align="center">
 
-## Tech I Use
+# Hi, I'm Aditya K
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,react,nextjs,tailwind,nodejs,fastapi,postgres,mongodb,docker&perline=11" alt="Python, Java, TypeScript, React, Next.js, Tailwind CSS, Node.js, FastAPI, PostgreSQL, MongoDB, Docker" />
+Computer Science student at Jain University · Interested in full-stack development and AI.
+
+<p>
+  <a href="https://www.linkedin.com/in/adityak11/"><img src="images/btn-linkedin.svg" height="34" alt="LinkedIn" /></a>&nbsp;
+  <img src="images/btn-discord.svg" height="34" alt="Discord" />&nbsp;
+  <a href="mailto:adityakm2026@gmail.com"><img src="images/btn-email.svg" height="34" alt="Email" /></a>
 </p>
 
-## Selected Projects
+</div>
 
-* **[Reach-Inbox](https://github.com/AdityaKrishnamurthy/Reach-Inbox)** — Email scheduler where every send is a BullMQ delayed job on Redis, with restart-safe scheduling, atomic per-sender rate limits and Google OAuth. *TypeScript, Express, PostgreSQL, Redis, Next.js*
-* **[Wayfarer](https://github.com/AdityaKrishnamurthy/Wayfarer)** — Multi-agent travel planner: parallel flight, hotel and activity agents, deterministic budgeting and source-tagged results, covered by 63 tests. *Python, FastAPI, React, TypeScript*
-* **[ClaimChain](https://github.com/AdityaKrishnamurthy/ClaimChain)** — Evidence-first claim checker: extracts checkable claims, searches live Wikipedia and labels each claim Supported, Disputed, Mixed or Unverified with verbatim excerpts. *Next.js, TypeScript, Groq*
-* **[Competitor-Autopsy](https://github.com/AdityaKrishnamurthy/Competitor-Autopsy)** — Cited competitor research engine that keeps only verbatim quotes from fetched pages, with an SSRF-safe fetcher and citation validation. *TypeScript, Express, React*
-* **[InterviewIQ](https://github.com/AdityaKrishnamurthy/InterviewIQ)** — Adaptive AI interview platform that cross-examines resume claims against a job description, with company personas and voice answers. *React, Node.js, MongoDB*
-* **[Multimodal Deepfake Detector](https://github.com/AdityaKrishnamurthy/Multimodal-deepfake-detector)** — Xception video branch and CNN audio branch fused with cross-modal attention; 94% accuracy on unseen identities. *Python, TensorFlow*
-* **[Real-Time Network Intrusion Detection](https://github.com/AdityaKrishnamurthy/DSA-MiniProject)** — Kafka streaming pipeline scoring network flows with an Isolation Forest and a live Streamlit dashboard. *Python, Kafka, scikit-learn*
-* **[RecoverX](https://github.com/AdityaKrishnamurthy/RecoverX)** — Razorpay Buildathon 2026: autonomous payment-recovery agent with LLM diagnosis, bounded retry workflows and an audit trail. *Next.js, Prisma, Inngest*
+---
+
+### Skills & Technologies
+
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /></a>
+  <a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=ffffff" alt="Next.js" /></a>
+  <a href="https://tanstack.com/"><img src="https://img.shields.io/badge/TanStack-161b22?style=flat-square&logo=tanstack&logoColor=FF4154" alt="TanStack" /></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" /></a>
+</p>
+
+### Featured Projects
+
+| Project | Description | Links |
+| :--- | :--- | :---: |
+| **TeamFlow** | Real-time Kanban boards for teams. | [<img src="images/github.svg" width="18" height="18" alt="TeamFlow on GitHub">](https://github.com/AdityaKrishnamurthy/TeamFlow)&nbsp;&nbsp;[<img src="images/demo.svg" width="18" height="18" alt="TeamFlow live demo">](https://teamflow-ecru-phi.vercel.app/) |
+| **InterviewIQ** | AI mock interviews with voice answers. | [<img src="images/github.svg" width="18" height="18" alt="InterviewIQ on GitHub">](https://github.com/AdityaKrishnamurthy/InterviewIQ)&nbsp;&nbsp;[<img src="images/demo.svg" width="18" height="18" alt="InterviewIQ live demo">](https://interviewiq-yb5d.onrender.com/) |
+| **Stillroom** | E-commerce store with checkout, orders, and inventory management. | [<img src="images/github.svg" width="18" height="18" alt="Stillroom on GitHub">](https://github.com/AdityaKrishnamurthy/Java-fullstack-ecommerce)&nbsp;&nbsp;[<img src="images/demo.svg" width="18" height="18" alt="Stillroom live demo">](https://stillroom-store.vercel.app/) |
+| **Multi-Agent Debate** | AI agents debate and fact-check claims before a judge delivers a verdict. | [<img src="images/github.svg" width="18" height="18" alt="Multi-Agent Debate on GitHub">](https://github.com/AdityaKrishnamurthy/Multi-Agent-Debate)&nbsp;&nbsp;[<img src="images/demo.svg" width="18" height="18" alt="Multi-Agent Debate live demo">](https://multi-agent-debate-eta.vercel.app/) |
+| **CLIBeats** | Terminal-inspired Android music player (co-developed). | [<img src="images/github.svg" width="18" height="18" alt="CLIBeats on GitHub">](https://github.com/Omprakash-p06/clibeats)&nbsp;&nbsp;[<img src="images/android-download.svg" width="18" height="18" alt="CLIBeats Android download">](https://github.com/Omprakash-p06/clibeats/releases/latest) |
+
+### GitHub Activity
+
+<a href="https://github.com/AdityaKrishnamurthy#js-contribution-activity">
+  <img src="images/heatmap.svg" width="100%" alt="Six months of public GitHub activity shown as a honeycomb heatmap." />
+</a>
