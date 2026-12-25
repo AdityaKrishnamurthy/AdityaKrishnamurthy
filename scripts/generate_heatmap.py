@@ -14,22 +14,22 @@ USERNAME = os.environ.get("GITHUB_USER", "AdityaKrishnamurthy")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_SVG = REPO_ROOT / "images" / "heatmap.svg"
 
-# Deep Obsidian + Electric Emerald Palette (deep forest -> vibrant emerald -> bright mint)
+# Deep Obsidian + Electric Cyan Palette (deep abyss -> vibrant cyan -> bright ice cyan)
 BG = "#08090d"
 DOT = "#161720"
 BORDER = "#222430"
 TEXT = "#f8fafc"
 TEXT_SEC = "#a5adc0"
 TEXT_MUTED = "#6d7489"
-ACCENT = "#34d399"
+ACCENT = "#22d3ee"
 
-# 5-step high-contrast Electric Emerald palette: (fill, text_color, border_stroke)
+# 5-step high-contrast Electric Cyan palette: (fill, text_color, border_stroke)
 SCALE = [
-    ("#111514", "#33423c", "#1d2623"),  # 0 contributions
-    ("#0d3b2b", "#a7f3d0", "#14533d"),  # level 1: deep forest + pale mint text
-    ("#057a55", "#ecfdf5", "#0e9f6e"),  # level 2: rich emerald + near-white text
-    ("#10b981", "#07110d", "#34d399"),  # level 3: vibrant emerald + obsidian text
-    ("#6ee7b7", "#07110d", "#a7f3d0"),  # level 4: bright mint + obsidian text
+    ("#101417", "#2e3d45", "#1a2329"),  # 0 contributions
+    ("#0b3340", "#cffafe", "#114c5e"),  # level 1: deep abyss + pale cyan text
+    ("#0e6b85", "#ecfeff", "#0891b2"),  # level 2: rich cyan + near-white text
+    ("#06b6d4", "#061014", "#22d3ee"),  # level 3: vibrant cyan + obsidian text
+    ("#67e8f9", "#061014", "#a5f3fc"),  # level 4: bright ice cyan + obsidian text
 ]
 
 
@@ -141,20 +141,25 @@ def main():
   <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
     <circle cx="2" cy="2" r="1.1" fill="{DOT}"/>
   </pattern>
-  <linearGradient id="emerald-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#059669"/>
-    <stop offset="100%" stop-color="#6ee7b7"/>
+  <linearGradient id="cyan-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#0891b2"/>
+    <stop offset="100%" stop-color="#67e8f9"/>
   </linearGradient>
 </defs>
 <rect width="{W}" height="{H}" rx="20" fill="{BG}"/>
 <rect width="{W}" height="{H}" rx="20" fill="url(#dotgrid)"/>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="19.5" fill="none" stroke="{BORDER}"/>
-<rect x="48" y="34" width="52" height="3.5" rx="1.75" fill="url(#emerald-grad)"/>
-<text x="48" y="72" class="s" font-size="32" font-weight="800" letter-spacing="-0.6" fill="{ACCENT}">{total_6m:,}<tspan fill="{TEXT}" font-size="20" font-weight="600" letter-spacing="0" dx="10">contributions in the last 6 months</tspan></text>
-<text x="{W - 48}" y="68" class="m" font-size="13.5" fill="{TEXT_MUTED}" text-anchor="end">{active_6m} active days · best streak {best_streak}d</text>
+<rect x="48" y="34" width="52" height="3.5" rx="1.75" fill="url(#cyan-grad)"/>
+<text x="48" y="72" class="s" font-size="32" font-weight="800" letter-spacing="-0.6" fill="{ACCENT}">{total_6m:,}<tspan fill="{TEXT}" font-size="20" font-weight="600" letter-spacing="0" dx="10">Contributions in the last 6 months</tspan></text>
+<g>
+  <rect x="{W - 356}" y="42" width="142" height="36" rx="10" fill="{SCALE[1][0]}" stroke="{SCALE[1][2]}" stroke-width="1.2"/>
+  <text x="{W - 285}" y="65" class="m" font-size="14" font-weight="700" fill="{ACCENT}" text-anchor="middle">{active_6m}<tspan fill="{TEXT}" font-weight="500" dx="6">Active days</tspan></text>
+  <rect x="{W - 202}" y="42" width="154" height="36" rx="10" fill="{SCALE[1][0]}" stroke="{SCALE[1][2]}" stroke-width="1.2"/>
+  <text x="{W - 125}" y="65" class="m" font-size="14" font-weight="500" fill="{TEXT}" text-anchor="middle">Best streak<tspan fill="{ACCENT}" font-weight="800" dx="6">{best_streak}d</tspan></text>
+</g>
 {''.join(month_labels)}
 {''.join(cells)}
-<text x="48" y="455" class="m" font-size="13.5" fill="{TEXT_MUTED}">contributions per day · @{USERNAME}</text>
+<text x="48" y="455" class="m" font-size="13.5" fill="{TEXT_MUTED}">Contributions per day · @{USERNAME}</text>
 <text x="{legend_x - 12:.0f}" y="455" class="m" font-size="13.5" fill="{TEXT_MUTED}" text-anchor="end">less</text>
 {''.join(legend_boxes)}
 <text x="{legend_x + len(SCALE) * 23 + 6:.0f}" y="455" class="m" font-size="13.5" fill="{TEXT_MUTED}">more</text>
