@@ -14,21 +14,22 @@ USERNAME = os.environ.get("GITHUB_USER", "AdityaKrishnamurthy")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_SVG = REPO_ROOT / "images" / "heatmap.svg"
 
-# Deep Obsidian + Vibrant Sunset (Plum -> Hot Magenta -> Electric Orange -> Luminous Gold)
+# Deep Obsidian + Ocean Teal Palette (deep sea -> vibrant teal -> luminous seafoam)
 BG = "#08090d"
-DOT = "#171822"
-BORDER = "#222433"
+DOT = "#161720"
+BORDER = "#222430"
 TEXT = "#f8fafc"
 TEXT_SEC = "#a5adc0"
 TEXT_MUTED = "#6d7489"
+ACCENT = "#2dd4bf"
 
-# 5-step high-contrast palette: (fill, text_color, border_stroke)
+# 5-step high-contrast Ocean Teal palette: (fill, text_color, border_stroke)
 SCALE = [
-    ("#12131b", "#3a3f54", "#1e202e"),  # 0 contributions
-    ("#4c1d4f", "#fce7f3", "#6b2970"),  # level 1: deep plum + crisp light pink text
-    ("#be185d", "#ffffff", "#db2777"),  # level 2: vibrant magenta + pure white text
-    ("#f97316", "#08090d", "#fb923c"),  # level 3: electric orange + obsidian text
-    ("#facc15", "#08090d", "#fde047"),  # level 4: luminous gold + obsidian text
+    ("#101516", "#2f4042", "#1b2526"),  # 0 contributions
+    ("#0e3a38", "#ccfbf1", "#134e4a"),  # level 1: deep sea + pale seafoam text
+    ("#0f766e", "#f0fdfa", "#14b8a6"),  # level 2: rich teal + near-white text
+    ("#14b8a6", "#061110", "#2dd4bf"),  # level 3: vibrant teal + obsidian text
+    ("#5eead4", "#061110", "#99f6e4"),  # level 4: luminous seafoam + obsidian text
 ]
 
 
@@ -140,17 +141,16 @@ def main():
   <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
     <circle cx="2" cy="2" r="1.1" fill="{DOT}"/>
   </pattern>
-  <linearGradient id="sunset-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#ec4899"/>
-    <stop offset="52%" stop-color="#f97316"/>
-    <stop offset="100%" stop-color="#facc15"/>
+  <linearGradient id="teal-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#0d9488"/>
+    <stop offset="100%" stop-color="#5eead4"/>
   </linearGradient>
 </defs>
 <rect width="{W}" height="{H}" rx="20" fill="{BG}"/>
 <rect width="{W}" height="{H}" rx="20" fill="url(#dotgrid)"/>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="19.5" fill="none" stroke="{BORDER}"/>
-<rect x="48" y="34" width="56" height="3.5" rx="1.75" fill="url(#sunset-grad)"/>
-<text x="48" y="72" class="s" font-size="32" font-weight="800" letter-spacing="-0.6" fill="url(#sunset-grad)">{total_6m:,}<tspan fill="{TEXT}" font-size="20" font-weight="600" letter-spacing="0" dx="10">contributions in the last 6 months</tspan></text>
+<rect x="48" y="34" width="52" height="3.5" rx="1.75" fill="url(#teal-grad)"/>
+<text x="48" y="72" class="s" font-size="32" font-weight="800" letter-spacing="-0.6" fill="{ACCENT}">{total_6m:,}<tspan fill="{TEXT}" font-size="20" font-weight="600" letter-spacing="0" dx="10">contributions in the last 6 months</tspan></text>
 <text x="{W - 48}" y="68" class="m" font-size="13.5" fill="{TEXT_MUTED}" text-anchor="end">{active_6m} active days · best streak {best_streak}d</text>
 {''.join(month_labels)}
 {''.join(cells)}
